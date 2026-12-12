@@ -2141,25 +2141,22 @@ body.auth-public-page .register-visual-pillars span { border-right: 0 !important
   --members-course-row-text: #c3d8c9;
   --members-cta-bg: #1b3325;
   --public-shadow-overlay: rgba(0, 0, 0, .42);
-  /* Softer status colours for dark surfaces: restrained fills, quiet borders,
-     and readable foregrounds without the neon/highlighter effect. */
-  --public-success-bg: rgba(34, 197, 94, .09);
-  --public-success-border: rgba(134, 239, 172, .22);
-  --public-success-strong: #a7e8bc;
-  /* Informational/warning state uses cool blue-white, not amber. */
-  --public-warning-bg: rgba(125, 174, 210, .10);
-  --public-warning-border: rgba(166, 202, 228, .24);
-  --public-warning-strong: #c3dced;
-  --public-danger-bg: rgba(143, 165, 184, .10);
-  --public-danger-border: rgba(175, 194, 210, .22);
-  --public-danger-strong: #d1deea;
-  /* Muted blue-cyan accents on dark surfaces; avoid electric cyan glow. */
-  /* Restrained blue accents, balanced against the green page foundation. */
-  --public-cyan-bg: rgba(111, 164, 207, .10);
-  --public-cyan-tint: rgba(111, 164, 207, .045);
-  --public-cyan-border: rgba(153, 193, 224, .24);
-  --public-cyan-shadow-soft: rgba(111, 164, 207, .10);
-  --public-cyan-shadow-strong: rgba(111, 164, 207, .16);
+  /* Dark-mode status palette: soft green, calm blue and cool white. */
+  --public-success-bg: rgba(91, 166, 119, .12);
+  --public-success-border: rgba(139, 205, 160, .25);
+  --public-success-strong: #b8e4c6;
+  --public-warning-bg: rgba(105, 151, 190, .12);
+  --public-warning-border: rgba(151, 187, 216, .25);
+  --public-warning-strong: #d0e2f0;
+  --public-danger-bg: rgba(174, 187, 199, .09);
+  --public-danger-border: rgba(190, 204, 216, .20);
+  --public-danger-strong: #dce6ed;
+  /* Blue accents are deliberately muted; no neon cyan or strong glow. */
+  --public-cyan-bg: rgba(105, 151, 190, .10);
+  --public-cyan-tint: rgba(105, 151, 190, .045);
+  --public-cyan-border: rgba(151, 187, 216, .22);
+  --public-cyan-shadow-soft: rgba(105, 151, 190, .08);
+  --public-cyan-shadow-strong: rgba(105, 151, 190, .13);
   --public-news-hackathon: #b9c9e8;
   --public-news-workshop: #9bd9b0;
   --public-news-achievement: #d8e5ef;
