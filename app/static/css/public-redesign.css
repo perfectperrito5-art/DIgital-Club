@@ -2141,20 +2141,23 @@ body.auth-public-page .register-visual-pillars span { border-right: 0 !important
   --members-course-row-text: #c3d8c9;
   --members-cta-bg: #1b3325;
   --public-shadow-overlay: rgba(0, 0, 0, .42);
-  --public-success-bg: rgba(34, 197, 94, .16);
-  --public-success-border: rgba(74, 222, 128, .38);
-  --public-success-strong: #4ade80;
-  --public-warning-bg: rgba(245, 158, 11, .16);
-  --public-warning-border: rgba(251, 191, 36, .38);
-  --public-warning-strong: #fbbf24;
+  /* Softer status colours for dark surfaces: restrained fills, quiet borders,
+     and readable foregrounds without the neon/highlighter effect. */
+  --public-success-bg: rgba(34, 197, 94, .09);
+  --public-success-border: rgba(134, 239, 172, .22);
+  --public-success-strong: #a7e8bc;
+  --public-warning-bg: rgba(245, 158, 11, .09);
+  --public-warning-border: rgba(253, 211, 77, .24);
+  --public-warning-strong: #f4d58b;
   --public-danger-bg: rgba(239, 68, 68, .16);
   --public-danger-border: rgba(248, 113, 113, .38);
   --public-danger-strong: #f87171;
-  --public-cyan-bg: rgba(34, 211, 238, .12);
-  --public-cyan-tint: rgba(34, 211, 238, .07);
-  --public-cyan-border: rgba(103, 232, 249, .35);
-  --public-cyan-shadow-soft: rgba(34, 211, 238, .2);
-  --public-cyan-shadow-strong: rgba(34, 211, 238, .3);
+  /* Muted blue-cyan accents on dark surfaces; avoid electric cyan glow. */
+  --public-cyan-bg: rgba(56, 139, 153, .10);
+  --public-cyan-tint: rgba(56, 139, 153, .045);
+  --public-cyan-border: rgba(125, 190, 197, .22);
+  --public-cyan-shadow-soft: rgba(56, 139, 153, .10);
+  --public-cyan-shadow-strong: rgba(56, 139, 153, .16);
   --public-news-hackathon: #f0abfc;
   --public-news-workshop: #86efac;
   --public-news-achievement: #fde047;
