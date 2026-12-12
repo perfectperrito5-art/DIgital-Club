@@ -21,6 +21,31 @@
   --members-course-row-border: #dceee2;
   --members-course-row-text: #4a6855;
   --members-cta-bg: #d9f1e5;
+  /* Shared semantic colours for public activity, content and media pages. */
+  --public-success-bg: rgba(0, 255, 0, .1);
+  --public-success-border: rgba(0, 255, 0, .3);
+  --public-success-strong: #16a34a;
+  --public-warning-bg: rgba(255, 170, 0, .1);
+  --public-warning-border: rgba(255, 170, 0, .3);
+  --public-warning-strong: #d97706;
+  --public-danger-bg: rgba(255, 0, 0, .1);
+  --public-danger-border: rgba(255, 0, 0, .3);
+  --public-danger-strong: #dc2626;
+  --public-cyan-bg: rgba(0, 255, 255, .1);
+  --public-cyan-border: rgba(0, 255, 255, .3);
+  --public-cyan-shadow-soft: rgba(0, 255, 255, .2);
+  --public-cyan-shadow-strong: rgba(0, 255, 255, .3);
+  --public-overlay-medium: rgba(0, 0, 0, .5);
+  --public-overlay-strong: rgba(0, 0, 0, .8);
+  --public-overlay-deep: rgba(0, 0, 0, .9);
+  --public-overlay-text: #ffffff;
+  --public-control-bg: rgba(255, 255, 255, .1);
+  --public-control-border: rgba(255, 255, 255, .3);
+  --public-control-hover: rgba(255, 255, 255, .2);
+  --public-news-hackathon: #ff00ff;
+  --public-news-workshop: #00ff00;
+  --public-news-achievement: #ffff00;
+  --public-news-announcement: #00aaff;
 }
 body:has(.navbar) { background: var(--public-bg); color: var(--public-ink); font-family: Inter, "Segoe UI", sans-serif; }
 body:has(.navbar) .main-content { background: var(--public-bg); }
@@ -2113,6 +2138,23 @@ body.auth-public-page .register-visual-pillars span { border-right: 0 !important
   --members-course-row-border: #355a41;
   --members-course-row-text: #c3d8c9;
   --members-cta-bg: #1b3325;
+  --public-success-bg: rgba(34, 197, 94, .16);
+  --public-success-border: rgba(74, 222, 128, .38);
+  --public-success-strong: #4ade80;
+  --public-warning-bg: rgba(245, 158, 11, .16);
+  --public-warning-border: rgba(251, 191, 36, .38);
+  --public-warning-strong: #fbbf24;
+  --public-danger-bg: rgba(239, 68, 68, .16);
+  --public-danger-border: rgba(248, 113, 113, .38);
+  --public-danger-strong: #f87171;
+  --public-cyan-bg: rgba(34, 211, 238, .12);
+  --public-cyan-border: rgba(103, 232, 249, .35);
+  --public-cyan-shadow-soft: rgba(34, 211, 238, .2);
+  --public-cyan-shadow-strong: rgba(34, 211, 238, .3);
+  --public-news-hackathon: #f0abfc;
+  --public-news-workshop: #86efac;
+  --public-news-achievement: #fde047;
+  --public-news-announcement: #7dd3fc;
 }
 :root[data-theme="dark"] body:has(.navbar) {
   background: var(--public-bg) !important;
