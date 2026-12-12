@@ -2209,3 +2209,87 @@ body.auth-public-page .register-visual-pillars span { border-right: 0 !important
 :root[data-theme="dark"] body:has(.navbar) .footer a:hover { color: #70d78a; }
 :root[data-theme="dark"] body:has(.navbar) .footer :is(.footer-bottom, .footer-links-grid, .footer-top) { border-color: var(--public-line); }
 :root[data-theme="dark"] body:has(.navbar) .theme-toggle i { color: #b7cbbd; }
+
+
+/* Learning topics: dark palette aligned with the members page. */
+:root[data-theme="dark"] body:has(.navbar) .learning-page {
+  color: var(--public-ink);
+  background: var(--public-bg);
+}
+:root[data-theme="dark"] body:has(.navbar) .learning-hero,
+:root[data-theme="dark"] body:has(.navbar) .learning-paths,
+:root[data-theme="dark"] body:has(.navbar) .learning-practice {
+  background: var(--members-intro-bg) !important;
+  border-color: var(--public-line);
+}
+:root[data-theme="dark"] body:has(.navbar) .learning-coverage,
+:root[data-theme="dark"] body:has(.navbar) .learning-tracks {
+  background: var(--public-bg) !important;
+  border-color: var(--public-line);
+}
+:root[data-theme="dark"] body:has(.navbar) .learning-hero-copy h1 {
+  color: var(--public-ink) !important;
+  -webkit-text-fill-color: var(--public-ink) !important;
+}
+:root[data-theme="dark"] body:has(.navbar) .learning-roadmap,
+:root[data-theme="dark"] body:has(.navbar) .learning-topic-grid,
+:root[data-theme="dark"] body:has(.navbar) .learning-track-grid {
+  background: var(--members-card-bg) !important;
+  border-color: var(--public-line) !important;
+}
+:root[data-theme="dark"] body:has(.navbar) .learning-roadmap {
+  border-color: var(--members-outline-border) !important;
+}
+:root[data-theme="dark"] body:has(.navbar) .learning-roadmap-head,
+:root[data-theme="dark"] body:has(.navbar) .learning-roadmap li strong,
+:root[data-theme="dark"] body:has(.navbar) .learning-topic-card h3,
+:root[data-theme="dark"] body:has(.navbar) .learning-path-copy h3,
+:root[data-theme="dark"] body:has(.navbar) .learning-track-grid h3,
+:root[data-theme="dark"] body:has(.navbar) .learning-practice-grid h3,
+:root[data-theme="dark"] body:has(.navbar) .learning-section-head h2,
+:root[data-theme="dark"] body:has(.navbar) .learning-tracks h2,
+:root[data-theme="dark"] body:has(.navbar) .learning-practice-title h2,
+:root[data-theme="dark"] body:has(.navbar) .learning-cta h2 {
+  color: var(--public-ink) !important;
+}
+:root[data-theme="dark"] body:has(.navbar) .learning-page :is(p, small, .learning-path-copy p, .learning-topic-card p, .learning-track-grid article p, .learning-practice-grid p, .learning-cta p) {
+  color: var(--public-muted);
+}
+:root[data-theme="dark"] body:has(.navbar) .learning-roadmap li > span {
+  border-color: var(--members-outline-border);
+  background: var(--members-card-icon-bg);
+  color: var(--members-card-accent);
+}
+:root[data-theme="dark"] body:has(.navbar) .learning-roadmap ol::before,
+:root[data-theme="dark"] body:has(.navbar) .learning-path-list,
+:root[data-theme="dark"] body:has(.navbar) .learning-path-row,
+:root[data-theme="dark"] body:has(.navbar) .learning-practice-grid article,
+:root[data-theme="dark"] body:has(.navbar) .learning-track-grid article {
+  border-color: var(--public-line) !important;
+}
+:root[data-theme="dark"] body:has(.navbar) .learning-topic-card > i,
+:root[data-theme="dark"] body:has(.navbar) .learning-path-number,
+:root[data-theme="dark"] body:has(.navbar) .learning-track-grid article > small,
+:root[data-theme="dark"] body:has(.navbar) .learning-practice-grid small,
+:root[data-theme="dark"] body:has(.navbar) .learning-outline-link,
+:root[data-theme="dark"] body:has(.navbar) .learning-track-grid article span {
+  color: var(--members-card-accent) !important;
+}
+:root[data-theme="dark"] body:has(.navbar) .learning-path-tags span {
+  border-color: var(--members-outline-border) !important;
+  background: var(--members-card-icon-bg) !important;
+  color: var(--members-course-row-text) !important;
+}
+:root[data-theme="dark"] body:has(.navbar) .learning-hero-links .btn-secondary,
+:root[data-theme="dark"] body:has(.navbar) .learning-cta-actions .btn-secondary {
+  border-color: var(--members-outline-border) !important;
+  color: var(--public-ink) !important;
+}
+:root[data-theme="dark"] body:has(.navbar) .learning-load-notice {
+  border-color: var(--public-line);
+  background: var(--members-card-bg);
+  color: var(--public-ink);
+}
+:root[data-theme="dark"] body:has(.navbar) .learning-load-notice > i {
+  color: var(--members-card-accent);
+}
