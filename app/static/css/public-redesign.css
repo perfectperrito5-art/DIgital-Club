@@ -32,6 +32,7 @@
   --public-danger-border: rgba(255, 0, 0, .3);
   --public-danger-strong: #dc2626;
   --public-cyan-bg: rgba(0, 255, 255, .1);
+  --public-cyan-tint: rgba(0, 255, 255, .05);
   --public-cyan-border: rgba(0, 255, 255, .3);
   --public-cyan-shadow-soft: rgba(0, 255, 255, .2);
   --public-cyan-shadow-strong: rgba(0, 255, 255, .3);
@@ -2150,6 +2151,7 @@ body.auth-public-page .register-visual-pillars span { border-right: 0 !important
   --public-danger-border: rgba(248, 113, 113, .38);
   --public-danger-strong: #f87171;
   --public-cyan-bg: rgba(34, 211, 238, .12);
+  --public-cyan-tint: rgba(34, 211, 238, .07);
   --public-cyan-border: rgba(103, 232, 249, .35);
   --public-cyan-shadow-soft: rgba(34, 211, 238, .2);
   --public-cyan-shadow-strong: rgba(34, 211, 238, .3);
