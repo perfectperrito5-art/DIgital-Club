@@ -2159,6 +2159,13 @@ body.auth-public-page .register-visual-pillars span { border-right: 0 !important
   --public-news-workshop: #86efac;
   --public-news-achievement: #fde047;
   --public-news-announcement: #7dd3fc;
+  --public-overlay-medium: rgba(0, 0, 0, .58);
+  --public-overlay-strong: rgba(0, 0, 0, .84);
+  --public-overlay-deep: rgba(0, 0, 0, .92);
+  --public-overlay-text: #ffffff;
+  --public-control-bg: rgba(255, 255, 255, .12);
+  --public-control-border: rgba(255, 255, 255, .34);
+  --public-control-hover: rgba(255, 255, 255, .22);
 }
 :root[data-theme="dark"] body:has(.navbar) {
   background: var(--public-bg) !important;
