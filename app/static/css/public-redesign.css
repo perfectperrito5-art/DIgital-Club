@@ -2144,13 +2144,13 @@ body.auth-public-page .register-visual-pillars span { border-right: 0 !important
   /* Dark-mode status palette: soft green, calm blue and cool white. */
   --public-success-bg: rgba(91, 166, 119, .12);
   --public-success-border: rgba(139, 205, 160, .25);
-  --public-success-strong: #b8e4c6;
+  --public-success-strong: #263d2e;
   --public-warning-bg: rgba(105, 151, 190, .12);
   --public-warning-border: rgba(151, 187, 216, .25);
-  --public-warning-strong: #d0e2f0;
+  --public-warning-strong: #293b4b;
   --public-danger-bg: rgba(174, 187, 199, .09);
   --public-danger-border: rgba(190, 204, 216, .20);
-  --public-danger-strong: #dce6ed;
+  --public-danger-strong: #34414b;
   /* Blue accents are deliberately muted; no neon cyan or strong glow. */
   --public-cyan-bg: rgba(105, 151, 190, .10);
   --public-cyan-tint: rgba(105, 151, 190, .045);
