@@ -129,7 +129,7 @@
     .event-card:hover {
         transform: translateY(-5px);
         border-color: var(--primary-color);
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        box-shadow: 0 10px 30px var(--public-shadow-overlay);
     }
     
     .event-card:hover::before {
@@ -180,15 +180,15 @@
     }
     
     .badge-status-upcoming {
-        background: rgba(0, 255, 0, 0.1);
+        background: var(--public-success-bg);
         color: var(--success-color);
-        border-color: rgba(0, 255, 0, 0.3);
+        border-color: var(--public-success-border);
     }
     
     .badge-status-past {
-        background: rgba(255, 170, 0, 0.1);
+        background: var(--public-warning-bg);
         color: var(--warning-color);
-        border-color: rgba(255, 170, 0, 0.3);
+        border-color: var(--public-warning-border);
     }
     
     .badge-public {
@@ -265,12 +265,12 @@
     .btn-primary {
         background: var(--gradient-primary);
         color: var(--bg-primary);
-        box-shadow: 0 2px 8px rgba(0, 255, 255, 0.2);
+        box-shadow: 0 2px 8px var(--public-cyan-shadow-soft);
     }
     
     .btn-primary:hover {
         transform: translateY(-2px);
-        box-shadow: 0 5px 15px rgba(0, 255, 255, 0.3);
+        box-shadow: 0 5px 15px var(--public-cyan-shadow-strong);
         color: var(--bg-primary);
     }
     
@@ -283,7 +283,7 @@
     .btn-outline:hover {
         border-color: var(--primary-color);
         color: var(--primary-color);
-        background: rgba(0, 255, 255, 0.05);
+        background: var(--public-cyan-tint);
     }
     
     /* Empty State */
