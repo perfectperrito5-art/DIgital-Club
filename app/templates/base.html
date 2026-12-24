@@ -142,14 +142,14 @@
                             <span class="theme-label">Light</span>
                         </button>
                     {% else %}
-                        <a href="{{ url_for('auth.login') }}" class="nav-link user-action login" role="menuitem">
-                            <i class="fas fa-sign-in-alt"></i>
-                            <span>Login</span>
-                        </a>
                         <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Toggle color theme">
                             <i class="fas fa-sun" aria-hidden="true"></i>
                             <span class="theme-label">Light</span>
                         </button>
+                        <a href="{{ url_for('auth.login') }}" class="nav-link user-action login" role="menuitem">
+                            <i class="fas fa-sign-in-alt"></i>
+                            <span>Login</span>
+                        </a>
                         <a href="{{ url_for('auth.register') }}" class="nav-link user-action register" role="menuitem">
                             <i class="fas fa-user-plus"></i>
                             <span>Join Digital Club</span>
